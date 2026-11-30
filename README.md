@@ -1,10 +1,11 @@
 ### 김택수 · Taeksu Kim
 
-AI Engineer — LLM 파인튜닝, Text-to-SQL, AI Agent 백엔드
+AI Engineer — LLM 파인튜닝, AI Agent, Text-to-SQL, 백엔드
 
 **Projects**
 
 - [text2sql-exec-eval](https://github.com/taxuyou/text2sql-exec-eval) — Text-to-SQL 실행 결과 채점기
+- [agent-trace-audit](https://github.com/taxuyou/agent-trace-audit) — Tool-calling Agent 실행 궤적·평가기 검증기
 
 **Highlights**
 
