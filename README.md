@@ -32,6 +32,16 @@
 <sub><code>Python</code> · <code>python-pptx</code> · <code>Claude Code</code></sub>
 </td>
 </tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/taxuyou/vision-det-audit"><b>vision-det-audit</b></a> · <sub>객체 탐지 검증 · 감사</sub><br /><br />
+<a href="https://github.com/taxuyou/vision-det-audit"><img src="https://raw.githubusercontent.com/taxuyou/vision-det-audit/main/docs/demo.gif?v=1" width="380" alt="vision-det-audit 데모" /></a><br /><br />
+<sub>다중 원천 COCO 고IoU 라벨 충돌 격리, 다중 상자 Greedy Top-K 오류 분석 및 증강 불변식 검증기</sub><br />
+<sub><code>Python</code> · <code>NumPy</code> · <code>COCO Audit</code></sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 <sub>mario109745@gmail.com</sub>
