@@ -14,6 +14,11 @@ AI 에이전트와 생성 결과물의 통과 기준을 코드로 고정하고, 
   </thead>
   <tbody>
     <tr>
+      <td valign="top"><a href="https://github.com/taxuyou/fnb-ai-pos"><b>fnb-ai-pos</b></a><br /><sub>AI Agent 백엔드</sub></td>
+      <td valign="top">F&amp;B 매장 운영 AI Agent 백엔드 · 승인 흐름 · 웹 시연 콘솔<br /><sub>규칙 22개·대화 맥락 우선 의도 분류, 허용 의도 12개·JSON 스키마 LLM 가드, <code>DRAFT → RISK_CHECKED → CONFIRMED</code> 발주 승인 및 30초 중복 확정 방지를 가상 데이터와 <code>/demo</code> 콘솔·<code>pytest</code> 261건으로 재현합니다.</sub></td>
+      <td valign="top"><code>Python</code><br /><code>FastAPI</code><br /><code>PostgreSQL</code><br /><code>Docker</code></td>
+    </tr>
+    <tr>
       <td valign="top"><a href="https://github.com/taxuyou/agent-trace-audit"><b>agent-trace-audit</b></a><br /><sub>Agent 평가 · 감사</sub></td>
       <td valign="top">Tool-calling Agent 실행 기록 규칙 검사 및 평가기 판정 감사 도구<br /><sub>스키마·도구 호출 누락·인자 근거·테스트 누출을 결정적 규칙으로 먼저 검사하고, 평가기 판정을 원문·정답 팩트와 대조해 <code>evaluator_error</code>·<code>missed_defect</code>를 분류합니다.</sub></td>
       <td valign="top"><code>Python</code><br /><code>stdlib</code></td>
